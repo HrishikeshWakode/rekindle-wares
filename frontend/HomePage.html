@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Spline+Sans%3Awght%40400%3B500%3B700" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #06e05d;
+      }
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 1,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+      #menu-button:checked ~ #menu-drawer {
+        transform: translateX(0);
+      }
+      #menu-button:checked ~ #menu-overlay {
+        display: block;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-white">
+<div class="relative flex size-full min-h-screen flex-col justify-between group/design-root" style='font-family: "Spline Sans", "Noto Sans", sans-serif;'>
+<input class="hidden" id="menu-button" type="checkbox"/>
+<div class="flex-grow">
+<header class="sticky top-0 z-20 bg-white/80 backdrop-blur-sm">
+<div class="flex items-center justify-between p-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-3xl text-green-600">eco</span>
+<h1 class="text-xl font-bold text-slate-800">EcoFinds</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex h-10 w-10 items-center justify-center rounded-full text-slate-600 hover:bg-slate-100">
+<span class="material-symbols-outlined">person</span>
+</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-full text-slate-600 hover:bg-slate-100">
+<span class="material-symbols-outlined"><a href="CartPage.html">shopping_cart</a></span>
+</button>
+<label class="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full text-slate-600 hover:bg-slate-100" for="menu-button">
+<span class="material-symbols-outlined">menu</span>
+</label>
+</div>
+</div>
+<div class="px-4 pb-3">
+<label class="flex w-full items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-4 h-12 focus-within:border-green-500 focus-within:ring-2 focus-within:ring-green-200">
+<span class="material-symbols-outlined text-slate-500">search</span>
+<input class="form-input w-full flex-1 border-none bg-transparent p-0 text-slate-700 placeholder:text-slate-500 focus:outline-none focus:ring-0" placeholder="Search for items" type="text"/>
+</label>
+</div>
+</header>
+<main>
+<div class="p-4">
+<div class="flex min-h-[220px] w-full flex-col justify-end overflow-hidden rounded-2xl bg-cover bg-center p-6 shadow-lg" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD9FyVN-sNEg8JgxTabBdj50BXLo5fEvZKhixu6mRgnvKYaNsOG2_cCSFNlJ6yY7ePIlerfDMYcNJxuYzOveyuBLxklPwq_9NtIbTm6gIAW6RNx7DxReeKw_oE0kRYoTT1OKTjezBGsMSC04nmCg_bbzVZTsHa7M_FC--fzsdY8D1asJAuKEJQkV0ENGWvQpsQ_lgesac8J0Tqg-L7VPuOyICQv_ePorpRT6WFMxcTHAVRVI0jHtB4bVmllviUJDsESVFBxhhGZ3Hkh");'>
+<div class="max-w-xs text-white">
+<h2 class="text-3xl font-bold">Live Sustainably</h2>
+<p class="mt-2 text-sm">Give pre-loved items a new life.</p>
+</div>
+</div>
+</div>
+<div class="flex gap-3 px-4 pb-4 overflow-x-auto">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-green-100 px-4 text-sm font-semibold text-green-800 shadow-sm">Clothes</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-slate-100 px-4 text-sm font-medium text-slate-700 hover:bg-slate-200">Electronics</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-slate-100 px-4 text-sm font-medium text-slate-700 hover:bg-slate-200">Books</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-slate-100 px-4 text-sm font-medium text-slate-700 hover:bg-slate-200">Home</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-slate-100 px-4 text-sm font-medium text-slate-700 hover:bg-slate-200">Vintage</button>
+</div>
+<div class="grid grid-cols-[repeat(auto-fill,minmax(160px,1fr))] gap-4 px-4">
+<div class="group flex flex-col gap-2">
+<div class="w-full overflow-hidden rounded-xl bg-cover bg-center aspect-square shadow-md transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCm3R035GOHKyHlN5pfK5LkT9UVxMiqNHO2pTL-UgMiDNksDOlTYB3-pCA0Myz2krRp8us--UGF0i2DcPuT5wISGjAsZYuAhl6MYobx7V4Jfl_NpjYrrjGR0IgaKXje1F7aVAXZ3__XLwigdfpXH6yM47zvjcjxGllGiSCvWUo-BcVXeJba5HzIiHfP0Vtz_b6-L4q74JJVqDa7E5w-QjwYEw3pqvi_8CdbUM43d3edjivINIeu-9ucwC63zTYoKcwgnKV8voC465u9");'></div>
+<div>
+<h3 class="font-semibold text-slate-800"><a href="ProductDetails.html">Vintage Denim Jacket</a></h3>
+<p class="text-sm text-slate-600">$45.00</p>
+</div>
+</div>
+<div class="group flex flex-col gap-2">
+<div class="w-full overflow-hidden rounded-xl bg-cover bg-center aspect-square shadow-md transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDF_6sAMlTrm513NQ_YXH23Z7hL3dcc__GkDgFh6eVlW6eP4Ufdiqkp7T8xjOwcMYt_0mlcnaoS5mrT6bKchGrRN5igJKTX9puGD4wZX8RMcTEflVJTLBQbQ4QHKxRTXsqGyT5QvK4Moi4o60iaIoH5gWIznr_F2FpUCCL0WzEwWxhMX5HdtinGhauathGC0ikeTMvT0IEnGVxkIdiqIGzxx5Jwgvjmt0RvHoGyKTu1wLSNBABbUqBL1Ve9f1MibRlI4uYNiu9idvjF");'></div>
+<div>
+<h3 class="font-semibold text-slate-800">Refurbished Laptop</h3>
+<p class="text-sm text-slate-600">$250.00</p>
+</div>
+</div>
+<div class="group flex flex-col gap-2">
+<div class="w-full overflow-hidden rounded-xl bg-cover bg-center aspect-square shadow-md transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCYy3QoqRQNoepM9k1kvYXmb1n420wNOXx4Tf1F9d2Yjkw1WJiFiolYFRiRqDwnxI97t2bwhqZNVy4KwBslEoBGjg0lyxPcQlxp2y8dab_HZJMuQ1qF6gKdmmlqCvbPfQ-4KzgH3CkTcYO-r24v4fxu_i1MO89sjTbTrE7XREx71_nRXMdQCamwBcFqVwLDQhpah5Gig7RciNRJQbP4JpXvcuK0NEy7iGXgP8KS7jGnKc1lqiyJ8HguwrC8TYeCenYZ_sKbiY7Sxqg1");'></div>
+<div>
+<h3 class="font-semibold text-slate-800">Classic Literature Set</h3>
+<p class="text-sm text-slate-600">$30.00</p>
+</div>
+</div>
+<div class="group flex flex-col gap-2">
+<div class="w-full overflow-hidden rounded-xl bg-cover bg-center aspect-square shadow-md transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBw8HxdgxqAoOkptIU4d1oG3ISKbbwg7UEMT0sjegWMAhctb9VFPIzSZVj_rYheEQojpfpYq-yRblzxZFlDT2kfLif7_YBL8z30EGSR1uWDQO08WHBwD--Dk4UswLj8kFIaNanBgGIiJDTcoqaZ9aMigWFxnhXWYtjeXdIlRHGdDT7r1oZMyY4Y6KM10daMkM5sEraQb_JZHs8a8hkHsKV-A7u_qrvoRb8aQ1_T0Q5A-AKtbRfFlUIm9vGHf02aDWHmY77ZC4qfQynD");'></div>
+<div>
+<h3 class="font-semibold text-slate-800">Handmade Ceramic Vase</h3>
+<p class="text-sm text-slate-600">$22.00</p>
+</div>
+</div>
+<div class="group flex flex-col gap-2">
+<div class="w-full overflow-hidden rounded-xl bg-cover bg-center aspect-square shadow-md transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCc3mi5V96G1QW6wetDbUDfkw40u6Q5zpWjJwT0cEGvmvebX7G6yGh4SuntOzfa2oqXLaB4H9Bt8kiq0t_l45er9SblUWQiIs1sqENl1Hm6AS4TYTj3hgxJHQU5wrJ7ZxVpkqEYAgcfHfh2yZdilBEXrV-aRyEQYVre6u0y9_Tfm4RjIAQh7uFt3jn_3vHXqYY67kky5Cy-pHbQUVXl5J-vDvVmtRMRyg7aoBeucTVUVfQN7ok7E5Op_ili1orI8m6IjiCvlt0eRytH");'></div>
+<div>
+<h3 class="font-semibold text-slate-800">Retro Film Camera</h3>
+<p class="text-sm text-slate-600">$120.00</p>
+</div>
+</div>
+<div class="group flex flex-col gap-2">
+<div class="w-full overflow-hidden rounded-xl bg-cover bg-center aspect-square shadow-md transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDWM4LdUyA95zqASNuH3F912mvprfS2P9wGA-vO39Bz_GZ6eGOUrtAyBsqHH_nbITptVcAFdHWhEbRXboy0h1ieHeiJ-OVcSuUlP7ZxzeVutOaQWPvF3xAuQXziOnbxOHOebHtMAKDfeHIxgWolFxz_B0TfHAa26zpk2ofGrB64RGatLVRPl8VgizaBh89JU-LGTc5u7s9f8xgXNnsaqA6ZyBXj8N7ZGedFU6ZRCTOfG1CMcwd5d49dWz2idIKcLth2mbbKw8sxtgN4");'></div>
+<div>
+<h3 class="font-semibold text-slate-800">Barely Used Sneakers</h3>
+<p class="text-sm text-slate-600">$75.00</p>
+</div>
+</div>
+</div>
+</main>
+</div>
+<label class="fixed inset-0 z-30 hidden bg-black/40 cursor-pointer" for="menu-button" id="menu-overlay"></label>
+<div class="fixed top-0 right-0 z-40 h-full w-80 max-w-full bg-white shadow-xl transition-transform duration-300 transform translate-x-full" id="menu-drawer">
+<div class="p-4">
+<div class="flex items-center justify-between pb-4 border-b">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-3xl text-green-600">eco</span>
+<h1 class="text-xl font-bold text-slate-800">EcoFinds</h1>
+</div>
+<label class="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full text-slate-600 hover:bg-slate-100" for="menu-button">
+<span class="material-symbols-outlined">close</span>
+</label>
+</div>
+<nav class="mt-6">
+<a class="flex items-center gap-4 p-3 rounded-lg text-slate-700 hover:bg-green-50" href="#">
+<span class="material-symbols-outlined text-green-600">home</span>
+<span class="font-medium">Home</span>
+</a>
+<a class="flex items-center gap-4 p-3 rounded-lg text-slate-700 hover:bg-green-50" href="#">
+<span class="material-symbols-outlined text-green-600">search</span>
+<span class="font-medium">Search</span>
+</a>
+<a class="flex items-center gap-4 p-3 rounded-lg text-slate-700 hover:bg-green-50" href="NewProduct.html">
+<span class="material-symbols-outlined text-green-600">sell</span>
+<span class="font-medium">Sell</span>
+</a>
+<a class="flex items-center gap-4 p-3 rounded-lg text-slate-700 hover:bg-green-50" href="#">
+<span class="material-symbols-outlined text-green-600">chat_bubble</span>
+<span class="font-medium">Messages</span>
+</a>
+<a class="flex items-center gap-4 p-3 rounded-lg text-slate-700 hover:bg-green-50" href="UserProfile.html">
+<span class="material-symbols-outlined text-green-600">person</span>
+<span class="font-medium">Profile</a></span>
+</a>
+</nav>
+</div>
+</div>
+</div>
+
+</body></html>

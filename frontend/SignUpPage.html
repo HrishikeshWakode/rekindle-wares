@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EcoFinds - Sign Up</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+    :root {
+      --primary-green: #22c55e;--light-gray: #f7fafc;
+      --medium-gray: #e2e8f0;
+      --dark-gray: #4a5568;
+      --text-color: #1f2937;
+    }
+    body {
+      font-family: 'Spline Sans', sans-serif;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-gray-50">
+<div class="flex flex-col min-h-screen justify-center items-center p-4">
+<div class="w-full max-w-md">
+<div class="text-center mb-8">
+<svg class="w-16 h-16 mx-auto text-[var(--primary-green)]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<h1 class="text-3xl font-bold text-gray-800 mt-2">EcoFinds</h1>
+<p class="text-gray-500 mt-1">Create your account</p>
+</div>
+<div class="bg-white p-8 rounded-2xl shadow-sm">
+<form class="space-y-6">
+<div>
+<label class="sr-only" for="username">Username</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute inset-y-0 left-0 flex items-center pl-3 text-gray-400">person</span>
+<input class="form-input block w-full rounded-xl border-gray-200 bg-gray-50 py-3 pl-10 pr-3 text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[var(--primary-green)] focus:border-transparent transition" id="username" name="username" placeholder="Username" required="" type="text"/>
+</div>
+</div>
+<div>
+<label class="sr-only" for="email">Email</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute inset-y-0 left-0 flex items-center pl-3 text-gray-400">mail</span>
+<input class="form-input block w-full rounded-xl border-gray-200 bg-gray-50 py-3 pl-10 pr-3 text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[var(--primary-green)] focus:border-transparent transition" id="email" name="email" placeholder="Email address" required="" type="email"/>
+</div>
+</div>
+<div>
+<label class="sr-only" for="password">Password</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute inset-y-0 left-0 flex items-center pl-3 text-gray-400">lock</span>
+<input class="form-input block w-full rounded-xl border-gray-200 bg-gray-50 py-3 pl-10 pr-3 text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[var(--primary-green)] focus:border-transparent transition" id="password" name="password" placeholder="Password" required="" type="password"/>
+</div>
+</div>
+<div>
+<label class="sr-only" for="confirm-password">Confirm Password</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute inset-y-0 left-0 flex items-center pl-3 text-gray-400">lock_reset</span>
+<input class="form-input block w-full rounded-xl border-gray-200 bg-gray-50 py-3 pl-10 pr-3 text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[var(--primary-green)] focus:border-transparent transition" id="confirm-password" name="confirm-password" placeholder="Confirm Password" required="" type="password"/>
+</div>
+</div>
+<div>
+<button class="w-full flex justify-center py-3 px-4 border border-transparent rounded-xl shadow-sm text-base font-medium text-white bg-[var(--primary-green)] hover:bg-green-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[var(--primary-green)] transition-transform transform hover:scale-105" type="submit">
+              Sign Up
+            </button>
+</div>
+</form>
+</div>
+<div class="mt-6 text-center">
+<p class="text-sm text-gray-600">
+          Already have an account?
+          <a class="font-medium text-[var(--primary-green)] hover:text-green-600" href="#"><a href="LoginPage.html">Login</a>
+            
+          </a>
+</p>
+</div>
+</div>
+</div>
+
+</body></html>

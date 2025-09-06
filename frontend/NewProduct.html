@@ -1,0 +1,83 @@
+<html><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Spline+Sans%3Awght%40400%3B500%3B700" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #06e05d;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-white">
+<div class="relative flex size-full min-h-screen flex-col bg-white group/design-root overflow-x-hidden" style='font-family: "Spline Sans", "Noto Sans", sans-serif;'>
+<div class="flex-grow p-6 space-y-8">
+<header class="flex items-center justify-between">
+<button class="text-zinc-900 p-2 -ml-2">
+<span class="material-symbols-outlined"> arrow_back </span>
+</button>
+<h1 class="text-2xl font-bold text-zinc-900">New Listing</h1>
+<div class="w-8"></div>
+</header>
+<main class="space-y-6">
+<div>
+<label class="block text-base font-medium text-zinc-800 mb-2" for="product-title">Product Title</label>
+<input class="w-full rounded-xl border-zinc-300 p-3 text-base focus:ring-2 focus:ring-green-400 focus:border-green-400 placeholder:text-zinc-400" id="product-title" placeholder="e.g., Vintage Leather Jacket" type="text"/>
+</div>
+<div>
+<label class="block text-base font-medium text-zinc-800 mb-2" for="description">Description</label>
+<textarea class="w-full rounded-xl border-zinc-300 p-3 text-base focus:ring-2 focus:ring-green-400 focus:border-green-400 placeholder:text-zinc-400" id="description" placeholder="Describe your item in detail..." rows="4"></textarea>
+</div>
+<div>
+<label class="block text-base font-medium text-zinc-800 mb-2" for="category">Category</label>
+<select class="w-full rounded-xl border-zinc-300 p-3 text-base focus:ring-2 focus:ring-green-400 focus:border-green-400 text-zinc-800" id="category">
+<option class="text-zinc-400">Select Category</option>
+<option>Clothing</option>
+<option>Accessories</option>
+<option>Furniture</option>
+</select>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block text-base font-medium text-zinc-800 mb-2" for="price">Price</label>
+<div class="relative">
+<span class="absolute inset-y-0 left-0 flex items-center pl-4 text-zinc-500 text-base">$</span>
+<input class="w-full rounded-xl border-zinc-300 pl-8 p-3 text-base focus:ring-2 focus:ring-green-400 focus:border-green-400 placeholder:text-zinc-400" id="price" placeholder="50.00" type="text"/>
+</div>
+</div>
+<div>
+<label class="block text-base font-medium text-zinc-800 mb-2" for="tags">Tags</label>
+<input class="w-full rounded-xl border-zinc-300 p-3 text-base focus:ring-2 focus:ring-green-400 focus:border-green-400 placeholder:text-zinc-400" id="tags" placeholder="e.g. vintage, eco" type="text"/>
+</div>
+</div>
+<div>
+<label class="block text-base font-medium text-zinc-800 mb-2">Product Image</label>
+<div class="w-full flex flex-col justify-center items-center gap-2 py-8 px-4 bg-zinc-50 text-zinc-600 rounded-xl border-2 border-dashed border-zinc-300 hover:bg-zinc-100 transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-4xl text-zinc-400"> cloud_upload </span>
+<span class="font-semibold">Tap to upload</span>
+<span class="text-sm text-zinc-500">PNG, JPG, GIF up to 10MB</span>
+</div>
+</div>
+</main>
+</div>
+<footer class="p-6 sticky bottom-0 bg-white border-t border-zinc-200">
+<button class="w-full bg-[var(--primary-color)] text-black font-bold py-4 rounded-xl hover:bg-green-500 transition-colors text-lg">
+          Submit Listing
+        </button>
+</footer>
+</div>
+
+</body></html>
