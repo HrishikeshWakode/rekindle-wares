@@ -14,7 +14,152 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      cart: {
+        Row: {
+          added_at: string | null
+          id: string
+          product_id: string
+          user_id: string
+        }
+        Insert: {
+          added_at?: string | null
+          id?: string
+          product_id: string
+          user_id: string
+        }
+        Update: {
+          added_at?: string | null
+          id?: string
+          product_id?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "cart_product_id_fkey"
+            columns: ["product_id"]
+            isOneToOne: false
+            referencedRelation: "products"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "cart_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      products: {
+        Row: {
+          category: Database["public"]["Enums"]["product_category"]
+          created_at: string | null
+          description: string
+          id: string
+          image_url: string | null
+          price: number
+          seller_id: string
+          status: Database["public"]["Enums"]["product_status"] | null
+          title: string
+          updated_at: string | null
+        }
+        Insert: {
+          category: Database["public"]["Enums"]["product_category"]
+          created_at?: string | null
+          description: string
+          id?: string
+          image_url?: string | null
+          price: number
+          seller_id: string
+          status?: Database["public"]["Enums"]["product_status"] | null
+          title: string
+          updated_at?: string | null
+        }
+        Update: {
+          category?: Database["public"]["Enums"]["product_category"]
+          created_at?: string | null
+          description?: string
+          id?: string
+          image_url?: string | null
+          price?: number
+          seller_id?: string
+          status?: Database["public"]["Enums"]["product_status"] | null
+          title?: string
+          updated_at?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "products_seller_id_fkey"
+            columns: ["seller_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      profiles: {
+        Row: {
+          created_at: string | null
+          id: string
+          updated_at: string | null
+          user_id: string
+          username: string
+        }
+        Insert: {
+          created_at?: string | null
+          id?: string
+          updated_at?: string | null
+          user_id: string
+          username: string
+        }
+        Update: {
+          created_at?: string | null
+          id?: string
+          updated_at?: string | null
+          user_id?: string
+          username?: string
+        }
+        Relationships: []
+      }
+      purchases: {
+        Row: {
+          buyer_id: string
+          id: string
+          price: number
+          product_id: string | null
+          purchase_date: string | null
+        }
+        Insert: {
+          buyer_id: string
+          id?: string
+          price: number
+          product_id?: string | null
+          purchase_date?: string | null
+        }
+        Update: {
+          buyer_id?: string
+          id?: string
+          price?: number
+          product_id?: string | null
+          purchase_date?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "purchases_buyer_id_fkey"
+            columns: ["buyer_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "purchases_product_id_fkey"
+            columns: ["product_id"]
+            isOneToOne: false
+            referencedRelation: "products"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
     }
     Views: {
       [_ in never]: never
@@ -23,7 +168,16 @@ export type Database = {
       [_ in never]: never
     }
     Enums: {
-      [_ in never]: never
+      product_category:
+        | "Electronics"
+        | "Clothing"
+        | "Home & Garden"
+        | "Books"
+        | "Sports"
+        | "Toys"
+        | "Furniture"
+        | "Other"
+      product_status: "active" | "sold" | "removed"
     }
     CompositeTypes: {
       [_ in never]: never
@@ -150,6 +304,18 @@ export type CompositeTypes<
 
 export const Constants = {
   public: {
-    Enums: {},
+    Enums: {
+      product_category: [
+        "Electronics",
+        "Clothing",
+        "Home & Garden",
+        "Books",
+        "Sports",
+        "Toys",
+        "Furniture",
+        "Other",
+      ],
+      product_status: ["active", "sold", "removed"],
+    },
   },
 } as const
